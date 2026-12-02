@@ -118,7 +118,7 @@ a {
 }
 
 .pet-aria .pet-photo {
-  object-position: center bottom;
+  object-position: center 60%;
 }
 
 .pet-location {
